@@ -1,0 +1,4 @@
+ - Converter PDF -> imagens
+ - Fazer OCR
+ - Fazer Embeddings
+ - Criar endpoint de query
